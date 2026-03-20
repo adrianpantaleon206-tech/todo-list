@@ -1,0 +1,97 @@
+/* Configuración Global */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    /* Usamos Roboto para todo el documento */
+    font-family: 'Roboto', sans-serif;
+    /* background-color: #e9ecef; */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Altura del viewport al 100% para centrar el contenedor */
+    height: 100vh; 
+    background-image: url(tecnologia.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.todo-container {
+    background-color: white;
+    /* Aplicamos el 75% de ancho y alto solicitado */
+    width: 75%;
+    height: 75%;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(216, 31, 31, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto; /* Por si las tareas superan el alto */
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.author {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Input y botones superiores */
+.todo-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 2;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Estilos de botones */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-btn { background-color: #9c12f896; color: white; }
+.edit-btn { background-color: #07ff13; color: #333; }
+.delete-btn { background-color: #35d1dc; color: white; }
+
+button:hover { opacity: 0.8; }
+
+/* Lista de tareas */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+}
